@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="High-Conversion Email Newsletter UI" />
+</div>
+
 # High-Engagement Email Newsletter — UI/UX & Marketing Design
 
 [![Design](https://img.shields.io/badge/Email_Design-Responsive_HTML_Template-teal.svg?style=for-the-badge)](https://github.com/rahaman1721)
